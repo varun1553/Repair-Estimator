@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#111827" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Spark Estimator" />
+    <title>Spark Homes Repair Estimator</title>
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <noscript>
+      <div class="noscript">
+        This estimator needs JavaScript enabled so it can calculate, save, and export repair estimates.
+      </div>
+    </noscript>
+
+    <div id="app"></div>
+    <input id="photo-input" type="file" accept="image/*" capture="environment" hidden />
+    <input id="price-upload" type="file" accept=".csv,text/csv" hidden />
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
